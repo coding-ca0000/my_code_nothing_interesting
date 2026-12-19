@@ -1,0 +1,46 @@
+=====================
+math stuff
+=====================
+to use {} use f like print(f"g {} h")
+use round() to round numbers
+use abs() to get the number of how far that number is from zero like -3 is 3
+pow() does powers like pow(3, 2) is 9
+max() finds the biggest number between numbers or variable
+min() is opssotie of max()
+first import math and then you have math.pi and math.e for pi and e number
+you can also use math.sqrt() for square root of nummbers for 9 it is 3
+math.ceil is used to round a number up like 9.1 -> 10 and math.fllor does the opposite so 9.9 -> 9
+=====================
+if statments
+=====================
+warning: be careful with the order of statements when using if
+for boleans use like this if sale: not if sale == True and make sure it is capital letter
+the logical operations are (and or not )
+conditional experssions are like this if x condition else y for example
+if "positive" if x > 0 else print("no)
+=====================
+. functions
+=====================
+use help(str) for all the . functions like find and count
+warning if none of the letters that find is looking for exist it will output -1 not 0
+=====================
+indexing
+=====================
+index starts from 0 supports "1234-hello" format and is like this [start:stop:step]
+negative index starts from the end
+[:2:3] will start from the start
+[0::2] will go until the last index
+=====================
+for loops
+=====================
+for loop is range, string, sequence,
+use continue to skip something and break to exit the loop
+=====================
+time function
+=====================
+import it as time then you can use sleep() to set a timer in seconds and after taht it will excute the code after it
+=====================
+nested loops
+=====================
+a loop within another loop (outer, inner)
+use print(x, end= " ") to add spaces and stuff
